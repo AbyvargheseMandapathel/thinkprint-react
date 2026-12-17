@@ -1,14 +1,17 @@
 # thinkprint-react
 
+> This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+
 ## About
 
-No description has been written yet.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+
+## Tech stack
 
 - **Main language:** JavaScript
-- **Origin:** This is an original repository.
-- **Last updated:** 2025-06-23
+- **Key dependencies:** @fortawesome/fontawesome-free, @fortawesome/free-solid-svg-icons, @fortawesome/react-fontawesome, @tailwindcss/vite, @vercel/blob, basic-ftp, express-fileupload, formidable, html-react-parser, iconv-lite, multer, mysql
 
-## Files
+## Project structure
 
 - `.gitignore`
 - `Product.txt`
@@ -25,9 +28,20 @@ No description has been written yet.
 - `vercel.json`
 - `vite.config.js`
 
+## Getting started
+
+```bash
+npm install
+npm run dev
+```
+
 ## Status
 
-Work in progress. Add setup and usage steps here once they are confirmed.
+Last updated 2026-12-17.
+
+## License
+
+No license file yet.
 
 ## Original notes
 
